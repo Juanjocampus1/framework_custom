@@ -1,0 +1,214 @@
+<dfx version="1.0">
+  <!-- Desktop Framework XML Format -->
+  <!-- Permite escribir HTML, CSS y lógica en un solo archivo -->
+  
+  <template>
+    <html>
+      <body>
+        <div id="app">
+          <nav class="navbar">
+            <div class="navbar-brand">DFX Demo</div>
+            <div class="navbar-menu">
+              <a href="#" class="nav-item active">Home</a>
+              <a href="#" class="nav-item">Features</a>
+              <a href="#" class="nav-item">About</a>
+            </div>
+          </nav>
+          
+          <div class="container">
+            <div class="hero">
+              <h1>Desktop Framework XML</h1>
+              <p class="subtitle">Write everything in one file!</p>
+            </div>
+            
+            <div class="features">
+              <div class="feature-card">
+                <h3>🚀 Simple</h3>
+                <p>All in one file - HTML, CSS, and logic</p>
+              </div>
+              
+              <div class="feature-card">
+                <h3>⚡ Fast</h3>
+                <p>Native C++ performance</p>
+              </div>
+              
+              <div class="feature-card">
+                <h3>💪 Powerful</h3>
+                <p>Full framework capabilities</p>
+              </div>
+            </div>
+            
+            <div class="demo-section">
+              <h2>Try It Out</h2>
+              <div class="form-group">
+                <input type="text" id="nameInput" placeholder="Enter your name" class="input" />
+                <button id="greetBtn" class="btn btn-primary">Greet Me!</button>
+              </div>
+              <div id="output" class="output"></div>
+            </div>
+          </div>
+        </div>
+      </body>
+    </html>
+  </template>
+  
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #0d1117;
+      color: #c9d1d9;
+      font-size: 16px;
+    }
+    
+    .navbar {
+      background-color: #161b22;
+      padding: 15px 30px;
+      border-width: 0 0 1px 0;
+      border-color: #30363d;
+      display: flex;
+    }
+    
+    .navbar-brand {
+      font-size: 24px;
+      color: #58a6ff;
+      margin-right: 30px;
+    }
+    
+    .navbar-menu {
+      display: flex;
+      gap: 20px;
+    }
+    
+    .nav-item {
+      color: #8b949e;
+      padding: 8px 16px;
+    }
+    
+    .nav-item.active {
+      color: #c9d1d9;
+      background-color: #21262d;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    
+    .hero {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    
+    .hero h1 {
+      font-size: 48px;
+      margin: 0 0 20px 0;
+      color: #ffffff;
+    }
+    
+    .subtitle {
+      font-size: 24px;
+      color: #8b949e;
+      margin: 0;
+    }
+    
+    .features {
+      display: flex;
+      gap: 30px;
+      margin-bottom: 60px;
+    }
+    
+    .feature-card {
+      background-color: #161b22;
+      padding: 30px;
+      border-width: 1px;
+      border-color: #30363d;
+      flex: 1;
+    }
+    
+    .feature-card h3 {
+      font-size: 24px;
+      margin: 0 0 15px 0;
+      color: #58a6ff;
+    }
+    
+    .feature-card p {
+      color: #8b949e;
+      margin: 0;
+      font-size: 16px;
+    }
+    
+    .demo-section {
+      background-color: #161b22;
+      padding: 40px;
+      border-width: 1px;
+      border-color: #30363d;
+    }
+    
+    .demo-section h2 {
+      margin: 0 0 30px 0;
+      color: #ffffff;
+      font-size: 32px;
+    }
+    
+    .form-group {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    
+    .input {
+      padding: 12px 20px;
+      background-color: #0d1117;
+      border-width: 1px;
+      border-color: #30363d;
+      color: #c9d1d9;
+      font-size: 16px;
+      flex: 1;
+    }
+    
+    .btn {
+      padding: 12px 24px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    
+    .btn-primary {
+      background-color: #238636;
+      color: #ffffff;
+    }
+    
+    .output {
+      padding: 20px;
+      background-color: #0d1117;
+      border-width: 1px;
+      border-color: #30363d;
+      min-height: 50px;
+      color: #58a6ff;
+      font-size: 18px;
+    }
+  </style>
+  
+  <script>
+    // JavaScript logic (will be executed when JS engine is integrated)
+    
+    function onGreetClick() {
+      const name = document.getElementById('nameInput').value;
+      const output = document.getElementById('output');
+      
+      if (name) {
+        output.textContent = `Hello, ${name}! Welcome to Desktop Framework!`;
+      } else {
+        output.textContent = 'Please enter your name first.';
+      }
+    }
+    
+    // Attach event listeners
+    document.getElementById('greetBtn').addEventListener('click', onGreetClick);
+    
+    // Initialize
+    console.log('DFX app initialized!');
+  </script>
+</dfx>

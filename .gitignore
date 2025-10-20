@@ -1,0 +1,62 @@
+# .gitignore for Desktop Framework
+
+# Build directories
+build/
+build-*/
+out/
+cmake-build-*/
+
+# IDE specific files
+.vscode/
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Visual Studio
+*.vcxproj
+*.vcxproj.filters
+*.sln
+Debug/
+Release/
+x64/
+x86/
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# Linux
+*.out
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Generated documentation
+docs/html/
+docs/latex/
